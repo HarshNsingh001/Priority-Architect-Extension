@@ -1,0 +1,15 @@
+.vscode/**
+.vscode-test/**
+out/**
+src/**
+node_modules/**
+tsconfig.json
+.gitignore
+.git/**
+vsc-extension-quickstart.md
+.vscodeignore
+**/*.map
+priority-architect-agent/**
+!priority_architect_backend.exe
+!priority_architect_backend
+!.env

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "scenario_01",
+    "title": "Crypto Trading Dashboard",
+    "description": "Build a real-time cryptocurrency trading dashboard using the Binance API. The system should stream live price data via WebSocket, display interactive charts with candlestick patterns, implement configurable price alerts with email/SMS notifications, track portfolio positions with P&L calculations, and provide basic risk management tools. Must handle Binance API rate limits and maintain sub-second latency for price updates.",
+    "expected": {
+      "domain": "fintech",
+      "min_tasks": 6,
+      "must_have_tasks": ["API Client", "WebSocket", "Alert"],
+      "min_mvp_tasks": 3,
+      "expected_constraints": ["API rate limiting", "latency"]
+    }
+  },
+  {
+    "id": "scenario_02",
+    "title": "AI-Powered SaaS Analytics Platform",
+    "description": "Create an analytics SaaS platform that uses AI to provide actionable insights from business data. Features include: automated data ingestion from multiple sources, AI-powered anomaly detection, natural language querying, customizable dashboards with drag-and-drop widgets, automated report generation, multi-tenant architecture with role-based access control.",
+    "expected": {
+      "domain": "saas",
+      "min_tasks": 6,
+      "must_have_tasks": ["Authentication", "Database", "API"],
+      "min_mvp_tasks": 3,
+      "expected_constraints": ["scalability", "security"]
+    }
+  },
+  {
+    "id": "scenario_03",
+    "title": "Automated SEO Research Pipeline",
+    "description": "Build an automated SEO research and optimization pipeline. The system should perform keyword research with search volume and difficulty analysis, analyze competitor content strategies, audit existing content for SEO issues, generate content briefs with optimal keyword placement, track ranking changes over time, and build a backlink opportunity database.",
+    "expected": {
+      "domain": "marketing",
+      "min_tasks": 5,
+      "must_have_tasks": ["Keyword", "Content", "SEO"],
+      "min_mvp_tasks": 2,
+      "expected_constraints": []
+    }
+  }
+]

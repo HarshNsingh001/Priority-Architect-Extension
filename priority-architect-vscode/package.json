@@ -1,0 +1,57 @@
+{
+  "name": "priority-architect-elite",
+  "displayName": "Priority Architect Elite",
+  "publisher": "harsh-singh",
+  "icon": "icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/harsh-singh/priority-architect-elite"
+  },
+  "license": "MIT",
+  "description": "Transform messy problems into structured, AI-ready execution plans. Precision scoring (1-10,000) for Principal Architects.",
+  "version": "1.0.0",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Other",
+    "Programming Languages",
+    "Productivity"
+  ],
+  "keywords": [
+    "ai",
+    "planning",
+    "priority",
+    "architect",
+    "tasks",
+    "llm",
+    "gemini",
+    "cursor"
+  ],
+  "activationEvents": [],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "priority-architect.planProject",
+        "title": "Priority Architect: Plan New Project"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "pretest": "npm run compile && npm run lint",
+    "lint": "eslint src --ext ts",
+    "test": "node ./out/test/runTest.js"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.80.0",
+    "@types/node": "18.x",
+    "@typescript-eslint/eslint-plugin": "^5.59.1",
+    "@typescript-eslint/parser": "^5.59.1",
+    "eslint": "^8.39.0",
+    "typescript": "^5.0.4"
+  }
+}

@@ -1,0 +1,58 @@
+[project]
+name = "priority-architect-agent"
+version = "1.0.0"
+description = "AI agent that converts messy real-world problems into structured, prioritized execution plans"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+    {name = "Harsh Singh"}
+]
+keywords = ["ai-agent", "priority", "task-planning", "cursor", "ai-native"]
+
+dependencies = [
+    "openai>=1.12.0",
+    "pydantic>=2.5.0",
+    "rich>=13.7.0",
+    "pyyaml>=6.0.1",
+    "click>=8.1.7",
+    "python-dotenv>=1.0.0",
+    "networkx>=3.2.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "flake8>=7.0.0",
+    "mypy>=1.8.0",
+]
+
+[project.scripts]
+priority-architect = "main:main"
+
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["agent*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_classes = ["Test*"]
+python_functions = ["test_*"]
+
+[tool.mypy]
+python_version = "3.10"
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = false
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
+ignore = ["E501"]

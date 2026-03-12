@@ -1,0 +1,333 @@
+{
+  "problem": {
+    "title": "Custom Problem",
+    "description": "build a real estate dashboard with maps and property auth",
+    "domain": "saas"
+  },
+  "analysis": {
+    "core_problem": "Build and deploy: build a real estate dashboard with maps and property auth",
+    "objectives": [
+      "Deliver a working custom problem",
+      "Real estate dashboard with maps and property auth"
+    ],
+    "stakeholders": [
+      "end users",
+      "developers"
+    ],
+    "constraints": [
+      {
+        "description": "Standard development best practices",
+        "severity": "low"
+      }
+    ],
+    "success_criteria": [
+      {
+        "description": "Core functionality works end-to-end",
+        "measurable": true
+      },
+      {
+        "description": "All critical user flows are functional",
+        "measurable": true
+      }
+    ],
+    "domain": "saas",
+    "assumptions": [
+      "Development team has access to required tools and environments"
+    ],
+    "risks": [
+      "Scope creep if requirements are not clearly bounded"
+    ]
+  },
+  "tasks": [
+    {
+      "id": "T002",
+      "title": "Database Schema Design",
+      "description": "Design and implement core database models and migrations",
+      "effort": "medium",
+      "scope": "full",
+      "dependencies": [],
+      "status": "pending",
+      "priority": {
+        "impact": 7900.0,
+        "urgency": 6500.0,
+        "complexity_inverse": 5000.0,
+        "dependency_weight": 7500.0,
+        "total": 6840.0
+      }
+    },
+    {
+      "id": "T001",
+      "title": "Authentication System",
+      "description": "Implement user authentication with JWT/OAuth2",
+      "effort": "medium",
+      "scope": "full",
+      "dependencies": [],
+      "status": "pending",
+      "priority": {
+        "impact": 7000.0,
+        "urgency": 7000.0,
+        "complexity_inverse": 5000.0,
+        "dependency_weight": 2500.0,
+        "total": 5925.0
+      }
+    },
+    {
+      "id": "T003",
+      "title": "Core API Layer",
+      "description": "Build RESTful API endpoints for primary resources",
+      "effort": "medium",
+      "scope": "full",
+      "dependencies": [
+        "T001",
+        "T002"
+      ],
+      "status": "pending",
+      "priority": {
+        "impact": 7500.0,
+        "urgency": 5000.0,
+        "complexity_inverse": 5000.0,
+        "dependency_weight": 1250.0,
+        "total": 5312.5
+      }
+    },
+    {
+      "id": "T004",
+      "title": "Data Ingestion Pipeline",
+      "description": "Create pipeline for importing and processing user data",
+      "effort": "large",
+      "scope": "full",
+      "dependencies": [
+        "T002"
+      ],
+      "status": "pending",
+      "priority": {
+        "impact": 6700.0,
+        "urgency": 4500.0,
+        "complexity_inverse": 2500.0,
+        "dependency_weight": 3750.0,
+        "total": 4757.5
+      }
+    },
+    {
+      "id": "T008",
+      "title": "Export & Reporting",
+      "description": "Build report generation and data export functionality",
+      "effort": "medium",
+      "scope": "nice_to_have",
+      "dependencies": [
+        "T005"
+      ],
+      "status": "pending",
+      "priority": {
+        "impact": 5500.0,
+        "urgency": 5000.0,
+        "complexity_inverse": 5000.0,
+        "dependency_weight": 0.0,
+        "total": 4425.0
+      }
+    },
+    {
+      "id": "T005",
+      "title": "Analytics Engine",
+      "description": "Build aggregation and metrics computation layer",
+      "effort": "large",
+      "scope": "nice_to_have",
+      "dependencies": [
+        "T004"
+      ],
+      "status": "pending",
+      "priority": {
+        "impact": 5700.0,
+        "urgency": 4500.0,
+        "complexity_inverse": 2500.0,
+        "dependency_weight": 2500.0,
+        "total": 4220.0
+      }
+    },
+    {
+      "id": "T007",
+      "title": "Multi-Tenant Support",
+      "description": "Implement org/team-based access control and data isolation",
+      "effort": "large",
+      "scope": "nice_to_have",
+      "dependencies": [
+        "T001",
+        "T003"
+      ],
+      "status": "pending",
+      "priority": {
+        "impact": 5900.0,
+        "urgency": 4500.0,
+        "complexity_inverse": 2500.0,
+        "dependency_weight": 0.0,
+        "total": 3915.0
+      }
+    },
+    {
+      "id": "T006",
+      "title": "Dashboard & Visualization",
+      "description": "Create interactive dashboard with charts and filters",
+      "effort": "large",
+      "scope": "nice_to_have",
+      "dependencies": [
+        "T005"
+      ],
+      "status": "pending",
+      "priority": {
+        "impact": 5300.0,
+        "urgency": 4500.0,
+        "complexity_inverse": 2500.0,
+        "dependency_weight": 0.0,
+        "total": 3705.0
+      }
+    }
+  ],
+  "phases": [
+    {
+      "phase_number": 1,
+      "name": "Foundation",
+      "description": "Setup and core infrastructure \u2014 no blocking dependencies",
+      "task_ids": [
+        "T002",
+        "T001"
+      ],
+      "estimated_duration": "1-2 days"
+    },
+    {
+      "phase_number": 3,
+      "name": "Extended Features",
+      "description": "Full-scope features for complete product experience",
+      "task_ids": [
+        "T002",
+        "T001",
+        "T003",
+        "T004"
+      ],
+      "estimated_duration": "3-5 days"
+    },
+    {
+      "phase_number": 4,
+      "name": "Polish & Extras",
+      "description": "Nice-to-have enhancements and optimizations",
+      "task_ids": [
+        "T008",
+        "T005",
+        "T007",
+        "T006"
+      ],
+      "estimated_duration": "2-4 days"
+    }
+  ],
+  "prompts": [
+    {
+      "task_id": "T002",
+      "task_title": "Database Schema Design",
+      "prompt": "## Task: Database Schema Design\n**Priority Score:** 6840/10000 | **Effort:** medium | **Scope:** full\n\nDesign and implement core database models and migrations\n\nThis task is part of a saas project.\nCore problem: Build and deploy: build a real estate dashboard with maps and property auth\nKey stakeholders: end users, developers.\n\n- Define clear data models with validation\n- Include database migration support\n- Handle data edge cases (null, empty, malformed)\n\n- [ ] Database Schema Design is implemented and functional\n- [ ] Code passes linting and type checks\n- [ ] Error handling covers common failure modes\n- [ ] Code is documented with clear docstrings\n\n- Standard development best practices (severity: low)\n\n- Follow existing project patterns and conventions\n- Write clean, well-documented code with type hints\n- Include error handling for edge cases\n- Keep it simple \u2014 MVP first, optimize later",
+      "context": "This task is part of a saas project.\nCore problem: Build and deploy: build a real estate dashboard with maps and property auth\nKey stakeholders: end users, developers.",
+      "acceptance_criteria": [
+        "Database Schema Design is implemented and functional",
+        "Code passes linting and type checks",
+        "Error handling covers common failure modes",
+        "Code is documented with clear docstrings"
+      ],
+      "priority_score": 6840
+    },
+    {
+      "task_id": "T001",
+      "task_title": "Authentication System",
+      "prompt": "## Task: Authentication System\n**Priority Score:** 5925/10000 | **Effort:** medium | **Scope:** full\n\nImplement user authentication with JWT/OAuth2\n\nThis task is part of a saas project.\nCore problem: Build and deploy: build a real estate dashboard with maps and property auth\nKey stakeholders: end users, developers.\n\n- Follow project conventions and patterns\n- Write clean, maintainable code\n- Include inline documentation\n\n- [ ] Authentication System is implemented and functional\n- [ ] Code passes linting and type checks\n- [ ] Error handling covers common failure modes\n- [ ] Code is documented with clear docstrings\n\n- Standard development best practices (severity: low)\n\n- Follow existing project patterns and conventions\n- Write clean, well-documented code with type hints\n- Include error handling for edge cases\n- Keep it simple \u2014 MVP first, optimize later",
+      "context": "This task is part of a saas project.\nCore problem: Build and deploy: build a real estate dashboard with maps and property auth\nKey stakeholders: end users, developers.",
+      "acceptance_criteria": [
+        "Authentication System is implemented and functional",
+        "Code passes linting and type checks",
+        "Error handling covers common failure modes",
+        "Code is documented with clear docstrings"
+      ],
+      "priority_score": 5925
+    },
+    {
+      "task_id": "T003",
+      "task_title": "Core API Layer",
+      "prompt": "## Task: Core API Layer\n**Priority Score:** 5312/10000 | **Effort:** medium | **Scope:** full\n\nBuild RESTful API endpoints for primary resources\n\nThis task is part of a saas project.\nCore problem: Build and deploy: build a real estate dashboard with maps and property auth\nThis task depends on: T001, T002 (ensure those are complete first).\nKey stakeholders: end users, developers.\n\n- Implement proper error handling for API failures\n- Add rate limiting support\n- Use environment variables for API credentials\n- Include request/response logging\n- Responsive design that works on different screen sizes\n- Clean, intuitive layout\n- Loading states and error displays\n\n- [ ] Core API Layer is implemented and functional\n- [ ] Code passes linting and type checks\n- [ ] Error handling covers common failure modes\n- [ ] Code is documented with clear docstrings\n\n- Standard development best practices (severity: low)\n\n- Follow existing project patterns and conventions\n- Write clean, well-documented code with type hints\n- Include error handling for edge cases\n- Keep it simple \u2014 MVP first, optimize later",
+      "context": "This task is part of a saas project.\nCore problem: Build and deploy: build a real estate dashboard with maps and property auth\nThis task depends on: T001, T002 (ensure those are complete first).\nKey stakeholders: end users, developers.",
+      "acceptance_criteria": [
+        "Core API Layer is implemented and functional",
+        "Code passes linting and type checks",
+        "Error handling covers common failure modes",
+        "Code is documented with clear docstrings"
+      ],
+      "priority_score": 5312
+    },
+    {
+      "task_id": "T004",
+      "task_title": "Data Ingestion Pipeline",
+      "prompt": "## Task: Data Ingestion Pipeline\n**Priority Score:** 4757/10000 | **Effort:** large | **Scope:** full\n\nCreate pipeline for importing and processing user data\n\nThis task is part of a saas project.\nCore problem: Build and deploy: build a real estate dashboard with maps and property auth\nThis task depends on: T002 (ensure those are complete first).\nKey stakeholders: end users, developers.\n\n- Define clear data models with validation\n- Include database migration support\n- Handle data edge cases (null, empty, malformed)\n\n- [ ] Data Ingestion Pipeline is implemented and functional\n- [ ] Code passes linting and type checks\n- [ ] Error handling covers common failure modes\n- [ ] Unit tests cover core logic\n- [ ] Code is documented with clear docstrings\n\n- Standard development best practices (severity: low)\n\n- Follow existing project patterns and conventions\n- Write clean, well-documented code with type hints\n- Include error handling for edge cases\n- Keep it simple \u2014 MVP first, optimize later",
+      "context": "This task is part of a saas project.\nCore problem: Build and deploy: build a real estate dashboard with maps and property auth\nThis task depends on: T002 (ensure those are complete first).\nKey stakeholders: end users, developers.",
+      "acceptance_criteria": [
+        "Data Ingestion Pipeline is implemented and functional",
+        "Code passes linting and type checks",
+        "Error handling covers common failure modes",
+        "Unit tests cover core logic",
+        "Code is documented with clear docstrings"
+      ],
+      "priority_score": 4757
+    },
+    {
+      "task_id": "T008",
+      "task_title": "Export & Reporting",
+      "prompt": "## Task: Export & Reporting\n**Priority Score:** 4425/10000 | **Effort:** medium | **Scope:** nice_to_have\n\nBuild report generation and data export functionality\n\nThis task is part of a saas project.\nCore problem: Build and deploy: build a real estate dashboard with maps and property auth\nThis task depends on: T005 (ensure those are complete first).\nKey stakeholders: end users, developers.\n\n- Define clear data models with validation\n- Include database migration support\n- Handle data edge cases (null, empty, malformed)\n- Responsive design that works on different screen sizes\n- Clean, intuitive layout\n- Loading states and error displays\n\n- [ ] Export & Reporting is implemented and functional\n- [ ] Code passes linting and type checks\n- [ ] Error handling covers common failure modes\n- [ ] Code is documented with clear docstrings\n\n- Standard development best practices (severity: low)\n\n- Follow existing project patterns and conventions\n- Write clean, well-documented code with type hints\n- Include error handling for edge cases\n- Keep it simple \u2014 MVP first, optimize later",
+      "context": "This task is part of a saas project.\nCore problem: Build and deploy: build a real estate dashboard with maps and property auth\nThis task depends on: T005 (ensure those are complete first).\nKey stakeholders: end users, developers.",
+      "acceptance_criteria": [
+        "Export & Reporting is implemented and functional",
+        "Code passes linting and type checks",
+        "Error handling covers common failure modes",
+        "Code is documented with clear docstrings"
+      ],
+      "priority_score": 4425
+    },
+    {
+      "task_id": "T005",
+      "task_title": "Analytics Engine",
+      "prompt": "## Task: Analytics Engine\n**Priority Score:** 4220/10000 | **Effort:** large | **Scope:** nice_to_have\n\nBuild aggregation and metrics computation layer\n\nThis task is part of a saas project.\nCore problem: Build and deploy: build a real estate dashboard with maps and property auth\nThis task depends on: T004 (ensure those are complete first).\nKey stakeholders: end users, developers.\n\n- Responsive design that works on different screen sizes\n- Clean, intuitive layout\n- Loading states and error displays\n\n- [ ] Analytics Engine is implemented and functional\n- [ ] Code passes linting and type checks\n- [ ] Error handling covers common failure modes\n- [ ] Unit tests cover core logic\n- [ ] Code is documented with clear docstrings\n\n- Standard development best practices (severity: low)\n\n- Follow existing project patterns and conventions\n- Write clean, well-documented code with type hints\n- Include error handling for edge cases\n- Keep it simple \u2014 MVP first, optimize later",
+      "context": "This task is part of a saas project.\nCore problem: Build and deploy: build a real estate dashboard with maps and property auth\nThis task depends on: T004 (ensure those are complete first).\nKey stakeholders: end users, developers.",
+      "acceptance_criteria": [
+        "Analytics Engine is implemented and functional",
+        "Code passes linting and type checks",
+        "Error handling covers common failure modes",
+        "Unit tests cover core logic",
+        "Code is documented with clear docstrings"
+      ],
+      "priority_score": 4220
+    },
+    {
+      "task_id": "T007",
+      "task_title": "Multi-Tenant Support",
+      "prompt": "## Task: Multi-Tenant Support\n**Priority Score:** 3915/10000 | **Effort:** large | **Scope:** nice_to_have\n\nImplement org/team-based access control and data isolation\n\nThis task is part of a saas project.\nCore problem: Build and deploy: build a real estate dashboard with maps and property auth\nThis task depends on: T001, T003 (ensure those are complete first).\nKey stakeholders: end users, developers.\n\n- Define clear data models with validation\n- Include database migration support\n- Handle data edge cases (null, empty, malformed)\n\n- [ ] Multi-Tenant Support is implemented and functional\n- [ ] Code passes linting and type checks\n- [ ] Error handling covers common failure modes\n- [ ] Unit tests cover core logic\n- [ ] Code is documented with clear docstrings\n\n- Standard development best practices (severity: low)\n\n- Follow existing project patterns and conventions\n- Write clean, well-documented code with type hints\n- Include error handling for edge cases\n- Keep it simple \u2014 MVP first, optimize later",
+      "context": "This task is part of a saas project.\nCore problem: Build and deploy: build a real estate dashboard with maps and property auth\nThis task depends on: T001, T003 (ensure those are complete first).\nKey stakeholders: end users, developers.",
+      "acceptance_criteria": [
+        "Multi-Tenant Support is implemented and functional",
+        "Code passes linting and type checks",
+        "Error handling covers common failure modes",
+        "Unit tests cover core logic",
+        "Code is documented with clear docstrings"
+      ],
+      "priority_score": 3915
+    },
+    {
+      "task_id": "T006",
+      "task_title": "Dashboard & Visualization",
+      "prompt": "## Task: Dashboard & Visualization\n**Priority Score:** 3705/10000 | **Effort:** large | **Scope:** nice_to_have\n\nCreate interactive dashboard with charts and filters\n\nThis task is part of a saas project.\nCore problem: Build and deploy: build a real estate dashboard with maps and property auth\nThis task depends on: T005 (ensure those are complete first).\nKey stakeholders: end users, developers.\n\n- Responsive design that works on different screen sizes\n- Clean, intuitive layout\n- Loading states and error displays\n\n- [ ] Dashboard & Visualization is implemented and functional\n- [ ] Code passes linting and type checks\n- [ ] Error handling covers common failure modes\n- [ ] Unit tests cover core logic\n- [ ] Code is documented with clear docstrings\n\n- Standard development best practices (severity: low)\n\n- Follow existing project patterns and conventions\n- Write clean, well-documented code with type hints\n- Include error handling for edge cases\n- Keep it simple \u2014 MVP first, optimize later",
+      "context": "This task is part of a saas project.\nCore problem: Build and deploy: build a real estate dashboard with maps and property auth\nThis task depends on: T005 (ensure those are complete first).\nKey stakeholders: end users, developers.",
+      "acceptance_criteria": [
+        "Dashboard & Visualization is implemented and functional",
+        "Code passes linting and type checks",
+        "Error handling covers common failure modes",
+        "Unit tests cover core logic",
+        "Code is documented with clear docstrings"
+      ],
+      "priority_score": 3705
+    }
+  ],
+  "mvp_tasks": [],
+  "total_score": 5353.3
+}

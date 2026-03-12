@@ -1,0 +1,47 @@
+# =============================================================================
+# Priority Architect Agent Configuration
+# =============================================================================
+
+agent:
+  name: "PriorityArchitect"
+  version: "1.0.0"
+  description: "AI agent that converts messy problems into prioritized execution plans"
+
+# Priority Scoring Weights (must sum to 1.0)
+priority:
+  weights:
+    impact: 0.35          # Business/user impact
+    urgency: 0.30         # Time sensitivity
+    complexity_inverse: 0.20  # Simpler tasks score higher (quick wins)
+    dependency_weight: 0.15   # Tasks that unblock others score higher
+  scale:
+    min: 1
+    max: 10000
+
+# Task Planning
+planner:
+  max_phases: 5           # Maximum number of sprint phases
+  mvp_threshold: 7500     # Tasks above this score are MVP-critical
+  enable_dependency_graph: true
+
+# Execution Prompt Generation
+executor:
+  style: "cursor"         # Target: cursor, generic
+  include_acceptance_criteria: true
+  include_context: true
+  max_prompt_length: 2000
+
+# LLM Configuration (overridden by environment variables)
+llm:
+  provider: "openai"
+  model: "gpt-4o"
+  temperature: 0.3
+  max_tokens: 4096
+  fallback_to_demo: true  # Use rule-based mode if no API key
+
+# Output Settings
+output:
+  format: "terminal"      # terminal, json, markdown
+  save_reports: true
+  reports_dir: "output"
+  color_theme: "monokai"

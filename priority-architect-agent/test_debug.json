@@ -1,0 +1,233 @@
+{
+  "problem": {
+    "title": "Custom Problem",
+    "description": "build a todo list web app",
+    "domain": "other"
+  },
+  "analysis": {
+    "core_problem": "Build and deploy: build a todo list web app",
+    "objectives": [
+      "Deliver a working custom problem",
+      "Todo list web app"
+    ],
+    "stakeholders": [
+      "end users",
+      "developers"
+    ],
+    "constraints": [
+      {
+        "description": "Standard development best practices",
+        "severity": "low"
+      }
+    ],
+    "success_criteria": [
+      {
+        "description": "Core functionality works end-to-end",
+        "measurable": true
+      },
+      {
+        "description": "All critical user flows are functional",
+        "measurable": true
+      }
+    ],
+    "domain": "other",
+    "assumptions": [
+      "Development team has access to required tools and environments"
+    ],
+    "risks": [
+      "Scope creep if requirements are not clearly bounded"
+    ]
+  },
+  "tasks": [
+    {
+      "id": "T001",
+      "title": "Project Setup & Configuration",
+      "description": "Initialize project structure, dependencies, and configuration files",
+      "effort": "small",
+      "scope": "full",
+      "dependencies": [],
+      "status": "pending",
+      "priority": {
+        "impact": 5800.0,
+        "urgency": 9200.0,
+        "complexity_inverse": 7500.0,
+        "dependency_weight": 8000.0,
+        "total": 7490.0
+      }
+    },
+    {
+      "id": "T002",
+      "title": "Core Data Models",
+      "description": "Design and implement core data structures and database schema",
+      "effort": "medium",
+      "scope": "full",
+      "dependencies": [
+        "T001"
+      ],
+      "status": "pending",
+      "priority": {
+        "impact": 7900.0,
+        "urgency": 5000.0,
+        "complexity_inverse": 5000.0,
+        "dependency_weight": 6000.0,
+        "total": 6165.0
+      }
+    },
+    {
+      "id": "T003",
+      "title": "Deliver a working custom problem",
+      "description": "Deliver a working custom problem",
+      "effort": "medium",
+      "scope": "full",
+      "dependencies": [
+        "T002"
+      ],
+      "status": "pending",
+      "priority": {
+        "impact": 5800.0,
+        "urgency": 5000.0,
+        "complexity_inverse": 5000.0,
+        "dependency_weight": 2000.0,
+        "total": 4830.0
+      }
+    },
+    {
+      "id": "T004",
+      "title": "Todo list web app",
+      "description": "Todo list web app",
+      "effort": "medium",
+      "scope": "full",
+      "dependencies": [
+        "T002"
+      ],
+      "status": "pending",
+      "priority": {
+        "impact": 5800.0,
+        "urgency": 5000.0,
+        "complexity_inverse": 5000.0,
+        "dependency_weight": 2000.0,
+        "total": 4830.0
+      }
+    },
+    {
+      "id": "T005",
+      "title": "Testing & Documentation",
+      "description": "Write tests, documentation, and deployment instructions",
+      "effort": "medium",
+      "scope": "nice_to_have",
+      "dependencies": [
+        "T003",
+        "T004"
+      ],
+      "status": "pending",
+      "priority": {
+        "impact": 4600.0,
+        "urgency": 5000.0,
+        "complexity_inverse": 5000.0,
+        "dependency_weight": 0.0,
+        "total": 4110.0
+      }
+    }
+  ],
+  "phases": [
+    {
+      "phase_number": 1,
+      "name": "Foundation",
+      "description": "Setup and core infrastructure \u2014 no blocking dependencies",
+      "task_ids": [
+        "T001"
+      ],
+      "estimated_duration": "1-2 days"
+    },
+    {
+      "phase_number": 3,
+      "name": "Extended Features",
+      "description": "Full-scope features for complete product experience",
+      "task_ids": [
+        "T001",
+        "T002",
+        "T003",
+        "T004"
+      ],
+      "estimated_duration": "3-5 days"
+    },
+    {
+      "phase_number": 4,
+      "name": "Polish & Extras",
+      "description": "Nice-to-have enhancements and optimizations",
+      "task_ids": [
+        "T005"
+      ],
+      "estimated_duration": "2-4 days"
+    }
+  ],
+  "prompts": [
+    {
+      "task_id": "T001",
+      "task_title": "Project Setup & Configuration",
+      "prompt": "## Task: Project Setup & Configuration\n**Priority Score:** 7490/10000 | **Effort:** small | **Scope:** full\n\nInitialize project structure, dependencies, and configuration files\n\nThis task is part of a other project.\nCore problem: Build and deploy: build a todo list web app\nKey stakeholders: end users, developers.\n\n- Follow project conventions and patterns\n- Write clean, maintainable code\n- Include inline documentation\n\n- [ ] Project Setup & Configuration is implemented and functional\n- [ ] Code passes linting and type checks\n- [ ] Error handling covers common failure modes\n- [ ] Code is documented with clear docstrings\n\n- Standard development best practices (severity: low)\n\n- Follow existing project patterns and conventions\n- Write clean, well-documented code with type hints\n- Include error handling for edge cases\n- Keep it simple \u2014 MVP first, optimize later",
+      "context": "This task is part of a other project.\nCore problem: Build and deploy: build a todo list web app\nKey stakeholders: end users, developers.",
+      "acceptance_criteria": [
+        "Project Setup & Configuration is implemented and functional",
+        "Code passes linting and type checks",
+        "Error handling covers common failure modes",
+        "Code is documented with clear docstrings"
+      ],
+      "priority_score": 7490
+    },
+    {
+      "task_id": "T002",
+      "task_title": "Core Data Models",
+      "prompt": "## Task: Core Data Models\n**Priority Score:** 6165/10000 | **Effort:** medium | **Scope:** full\n\nDesign and implement core data structures and database schema\n\nThis task is part of a other project.\nCore problem: Build and deploy: build a todo list web app\nThis task depends on: T001 (ensure those are complete first).\nKey stakeholders: end users, developers.\n\n- Define clear data models with validation\n- Include database migration support\n- Handle data edge cases (null, empty, malformed)\n\n- [ ] Core Data Models is implemented and functional\n- [ ] Code passes linting and type checks\n- [ ] Error handling covers common failure modes\n- [ ] Code is documented with clear docstrings\n\n- Standard development best practices (severity: low)\n\n- Follow existing project patterns and conventions\n- Write clean, well-documented code with type hints\n- Include error handling for edge cases\n- Keep it simple \u2014 MVP first, optimize later",
+      "context": "This task is part of a other project.\nCore problem: Build and deploy: build a todo list web app\nThis task depends on: T001 (ensure those are complete first).\nKey stakeholders: end users, developers.",
+      "acceptance_criteria": [
+        "Core Data Models is implemented and functional",
+        "Code passes linting and type checks",
+        "Error handling covers common failure modes",
+        "Code is documented with clear docstrings"
+      ],
+      "priority_score": 6165
+    },
+    {
+      "task_id": "T003",
+      "task_title": "Deliver a working custom problem",
+      "prompt": "## Task: Deliver a working custom problem\n**Priority Score:** 4830/10000 | **Effort:** medium | **Scope:** full\n\nDeliver a working custom problem\n\nThis task is part of a other project.\nCore problem: Build and deploy: build a todo list web app\nThis task depends on: T002 (ensure those are complete first).\nKey stakeholders: end users, developers.\n\n- Implement reconnection logic for dropped connections\n- Add heartbeat/ping mechanism\n- Buffer messages during reconnection\n\n- [ ] Deliver a working custom problem is implemented and functional\n- [ ] Code passes linting and type checks\n- [ ] Error handling covers common failure modes\n- [ ] Code is documented with clear docstrings\n\n- Standard development best practices (severity: low)\n\n- Follow existing project patterns and conventions\n- Write clean, well-documented code with type hints\n- Include error handling for edge cases\n- Keep it simple \u2014 MVP first, optimize later",
+      "context": "This task is part of a other project.\nCore problem: Build and deploy: build a todo list web app\nThis task depends on: T002 (ensure those are complete first).\nKey stakeholders: end users, developers.",
+      "acceptance_criteria": [
+        "Deliver a working custom problem is implemented and functional",
+        "Code passes linting and type checks",
+        "Error handling covers common failure modes",
+        "Code is documented with clear docstrings"
+      ],
+      "priority_score": 4830
+    },
+    {
+      "task_id": "T004",
+      "task_title": "Todo list web app",
+      "prompt": "## Task: Todo list web app\n**Priority Score:** 4830/10000 | **Effort:** medium | **Scope:** full\n\nTodo list web app\n\nThis task is part of a other project.\nCore problem: Build and deploy: build a todo list web app\nThis task depends on: T002 (ensure those are complete first).\nKey stakeholders: end users, developers.\n\n- Follow project conventions and patterns\n- Write clean, maintainable code\n- Include inline documentation\n\n- [ ] Todo list web app is implemented and functional\n- [ ] Code passes linting and type checks\n- [ ] Error handling covers common failure modes\n- [ ] Code is documented with clear docstrings\n\n- Standard development best practices (severity: low)\n\n- Follow existing project patterns and conventions\n- Write clean, well-documented code with type hints\n- Include error handling for edge cases\n- Keep it simple \u2014 MVP first, optimize later",
+      "context": "This task is part of a other project.\nCore problem: Build and deploy: build a todo list web app\nThis task depends on: T002 (ensure those are complete first).\nKey stakeholders: end users, developers.",
+      "acceptance_criteria": [
+        "Todo list web app is implemented and functional",
+        "Code passes linting and type checks",
+        "Error handling covers common failure modes",
+        "Code is documented with clear docstrings"
+      ],
+      "priority_score": 4830
+    },
+    {
+      "task_id": "T005",
+      "task_title": "Testing & Documentation",
+      "prompt": "## Task: Testing & Documentation\n**Priority Score:** 4110/10000 | **Effort:** medium | **Scope:** nice_to_have\n\nWrite tests, documentation, and deployment instructions\n\nThis task is part of a other project.\nCore problem: Build and deploy: build a todo list web app\nThis task depends on: T003, T004 (ensure those are complete first).\nKey stakeholders: end users, developers.\n\n- Follow project conventions and patterns\n- Write clean, maintainable code\n- Include inline documentation\n\n- [ ] Testing & Documentation is implemented and functional\n- [ ] Code passes linting and type checks\n- [ ] Error handling covers common failure modes\n- [ ] Code is documented with clear docstrings\n\n- Standard development best practices (severity: low)\n\n- Follow existing project patterns and conventions\n- Write clean, well-documented code with type hints\n- Include error handling for edge cases\n- Keep it simple \u2014 MVP first, optimize later",
+      "context": "This task is part of a other project.\nCore problem: Build and deploy: build a todo list web app\nThis task depends on: T003, T004 (ensure those are complete first).\nKey stakeholders: end users, developers.",
+      "acceptance_criteria": [
+        "Testing & Documentation is implemented and functional",
+        "Code passes linting and type checks",
+        "Error handling covers common failure modes",
+        "Code is documented with clear docstrings"
+      ],
+      "priority_score": 4110
+    }
+  ],
+  "mvp_tasks": [],
+  "total_score": 6102.9
+}
