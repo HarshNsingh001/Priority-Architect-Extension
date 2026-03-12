@@ -1,7 +1,7 @@
 {
   "name": "priority-architect-elite",
   "displayName": "Priority Architect Elite",
-  "publisher": "harsh-singh",
+  "publisher": "HarshNarayanSingh",
   "icon": "icon.png",
   "repository": {
     "type": "git",
@@ -15,8 +15,7 @@
   },
   "categories": [
     "Other",
-    "Programming Languages",
-    "Productivity"
+    "Programming Languages"
   ],
   "keywords": [
     "ai",
